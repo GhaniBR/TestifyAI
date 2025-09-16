@@ -1,0 +1,370 @@
+[
+    {
+        "index": 1,
+        "xpath": "//a[contains(@class, 'ytp-title-channel-logo')]",
+        "predicted_action": null,
+        "status": "Skipped (Invisible or Disabled)",
+        "error": null,
+        "element_outerHTML": "<a class=\"ytp-title-channel-logo\" target=\"_blank\" role=\"link\" tabindex=\"0\"></a>"
+    },
+    {
+        "index": 2,
+        "xpath": "//button[@aria-label='Play on TV']",
+        "predicted_action": null,
+        "status": "Skipped (Invisible or Disabled)",
+        "error": null,
+        "element_outerHTML": "<button class=\"ytp-remote-button ytp-button\" title=\"\" data-tooltip-title=\"Play on TV\" aria-haspopup=\"true\" data-priority=\"10\" aria-label=\"Play on TV\" style=\"display: none;\"><svg height=\"100%\" version=\"1.1\" viewBox=\"0 0 36 36\" width=\"100%\"><use class=\"ytp-svg-shadow\" xlink:href=\"#ytp-id-20\"></use><path d=\"M27,9 L9,9 C7.9,9 7,9.9 7,11 L7,14 L9,14 L9,11 L27,11 L27,25 L20,25 L20,27 L27,27 C28.1,27 29,26.1 29,25 L29,11 C29,9.9 28.1,9 27,9 L27,9 Z M7,24 L7,27 L10,27 C10,25.34 8.66,24 7,24 L7,24 Z M7,20 L7,22 C9.76,22 12,24.24 12,27 L14,27 C14,23.13 10.87,20 7,20 L7,20 Z M7,16 L7,18 C11.97,18 16,22.03 16,27 L18,27 C18,20.92 13.07,16 7,16 L7,16 Z\" fill=\"#fff\" id=\"ytp-id-20\"></path></svg></button>"
+    },
+    {
+        "index": 3,
+        "xpath": "//a[contains(@class, 'ytp-featured-product-container')]",
+        "predicted_action": null,
+        "status": "Skipped (Invisible or Disabled)",
+        "error": null,
+        "element_outerHTML": "<a class=\"ytp-featured-product-container\"><div class=\"ytp-featured-product-thumbnail\"><img><div class=\"ytp-featured-product-open-in-new\"></div></div><div class=\"ytp-featured-product-details\"><text class=\"ytp-featured-product-title\"></text><div class=\"ytp-featured-product-price-container\"><text class=\"ytp-featured-product-price-when-promotion-text-enabled\" aria-hidden=\"true\"></text><text class=\"ytp-featured-product-promotion-text\" aria-hidden=\"true\"></text></div><div class=\"ytp-featured-product-when-promotion-text-enabled\"><text class=\"ytp-featured-product-affiliate-disclaimer-when-promotion-text-enabled\"></text><div class=\"ytp-featured-product-trending\" style=\"display: none;\"><div class=\"ytp-featured-product-trending-icon\"></div><text class=\"ytp-featured-product-trending-text\"></text></div><text class=\"ytp-featured-product-vendor-when-promotion-text-enabled\"></text></div></div><button class=\"ytp-featured-product-overflow-icon ytp-button\" aria-haspopup=\"true\" style=\"\"></button></a>"
+    },
+    {
+        "index": 4,
+        "xpath": "//button[@aria-label='Close']",
+        "predicted_action": null,
+        "status": "Skipped (Invisible or Disabled)",
+        "error": null,
+        "element_outerHTML": "<button class=\"ytp-gated-actions-overlay-miniplayer-close-button ytp-button\" aria-label=\"Close\"><svg height=\"100%\" viewBox=\"0 0 24 24\" width=\"100%\"><path d=\"M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z\" fill=\"#fff\"></path></svg></button>"
+    },
+    {
+        "index": 5,
+        "xpath": "//a[@aria-label='Sign in']",
+        "predicted_action": "clickable",
+        "status": "Success (Clicked Element)",
+        "error": null,
+        "element_outerHTML": "<a href=\"https://accounts.google.com/ServiceLogin?service=youtube&amp;uilel=3&amp;passive=true&amp;continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%253FthemeRefresh%253D1&amp;hl=en&amp;ec=65620\" rel=\"nofollow\" class=\"yt-spec-button-shape-next yt-spec-button-shape-next--outline yt-spec-button-shape-next--overlay yt-spec-button-shape-next--size-m yt-spec-button-shape-next--icon-leading yt-spec-button-shape-next--enable-backdrop-filter-experiment\" aria-haspopup=\"false\" force-new-state=\"true\" aria-label=\"Sign in\" aria-current=\"false\" style=\"\"><div aria-hidden=\"true\" class=\"yt-spec-button-shape-next__icon\"><span class=\"ytIconWrapperHost\" style=\"width: 24px; height: 24px;\"><span class=\"yt-icon-shape ytSpecIconShapeHost\"><div style=\"width: 100%; height: 100%; display: block; fill: currentcolor;\"><svg xmlns=\"http://www.w3.org/2000/svg\" height=\"24\" viewBox=\"0 0 24 24\" width=\"24\" focusable=\"false\" aria-hidden=\"true\" style=\"pointer-events: none; display: inherit; width: 100%; height: 100%;\"><path d=\"M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 1c4.96 0 9 4.04 9 9 0 1.42-.34 2.76-.93 3.96-1.53-1.72-3.98-2.89-7.38-3.03A3.996 3.996 0 0016 9c0-2.21-1.79-4-4-4S8 6.79 8 9c0 1.97 1.43 3.6 3.31 3.93-3.4.14-5.85 1.31-7.38 3.03C3.34 14.76 3 13.42 3 12c0-4.96 4.04-9 9-9zM9 9c0-1.65 1.35-3 3-3s3 1.35 3 3-1.35 3-3 3-3-1.35-3-3zm3 12c-3.16 0-5.94-1.64-7.55-4.12C6.01 14.93 8.61 13.9 12 13.9c3.39 0 5.99 1.03 7.55 2.98C17.94 19.36 15.16 21 12 21z\"></path></svg></div></span></span></div><div class=\"yt-spec-button-shape-next__button-text-content\"><span class=\"yt-core-attributed-string yt-core-attributed-string--white-space-no-wrap\" role=\"text\">Sign in</span></div><yt-touch-feedback-shape aria-hidden=\"true\" class=\"yt-spec-touch-feedback-shape yt-spec-touch-feedback-shape--overlay-touch-response\"><div class=\"yt-spec-touch-feedback-shape__stroke\"></div><div class=\"yt-spec-touch-feedback-shape__fill\"></div></yt-touch-feedback-shape></a>"
+    },
+    {
+        "index": 6,
+        "xpath": "//a[contains(@class, 'ytp-share-panel-link')]",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 7,
+        "xpath": "//button[contains(@class, 'ytp-suggested-action-badge-dismiss-button-icon')]",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 8,
+        "xpath": "//a[contains(@class, 'ytp-prev-button')]",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 9,
+        "xpath": "//button[@aria-label='Play (k)']",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 10,
+        "xpath": "//a[contains(@class, 'yt-simple-endpoint')]",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 11,
+        "xpath": "//button[@aria-label='Show cards']",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 12,
+        "xpath": "//a[@id='media-container-link']",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 13,
+        "xpath": "(//a)[13]",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 14,
+        "xpath": "//button[contains(@class, 'ytp-button')]",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 15,
+        "xpath": "//button[contains(@class, 'ytp-live-badge')]",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 16,
+        "xpath": "//button[contains(@class, 'ytp-share-panel-close')]",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 17,
+        "xpath": "//button[@aria-label='Mute (m)']",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 18,
+        "xpath": "//button[@aria-label='Playlist']",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 19,
+        "xpath": "//input[@name='search_query']",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 20,
+        "xpath": "//button[@id='button']",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 21,
+        "xpath": "//a[@aria-label='Next (SHIFT+n)']",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 22,
+        "xpath": "//a[contains(@class, 'ytp-playlist-menu-title-name')]",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 23,
+        "xpath": "//button[@aria-label='Skip navigation']",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 24,
+        "xpath": "//a[@id='logo']",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 25,
+        "xpath": "//button[@aria-label='Watch later']",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 26,
+        "xpath": "//button[@aria-label='Search with your voice']",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 27,
+        "xpath": "//button[@aria-label='Settings']",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 28,
+        "xpath": "//a[@id='endpoint']",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 29,
+        "xpath": "//button[@aria-label='Play']",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 30,
+        "xpath": "//input[contains(@class, 'ytp-share-panel-include-playlist-checkbox')]",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 31,
+        "xpath": "//button[@aria-label='Search']",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 32,
+        "xpath": "//button[contains(@class, 'ytp-pip-button')]",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 33,
+        "xpath": "//button[@aria-label='Subtitles/closed captions unavailable']",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 34,
+        "xpath": "//a[contains(@class, 'ytp-paid-content-overlay-link')]",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 35,
+        "xpath": "//button[@aria-label='More']",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 36,
+        "xpath": "//button[contains(@class, 'ytp-featured-product-overflow-icon')]",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 37,
+        "xpath": "//button[@aria-label='Copy link']",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 38,
+        "xpath": "//button[@aria-label='Full screen (f)']",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 39,
+        "xpath": "//a[contains(@class, 'ytp-suggested-action-container')]",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 40,
+        "xpath": "//a[contains(@class, 'ytp-title-channel-name')]",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 41,
+        "xpath": "//button[contains(@class, 'ytp-chapter-title')]",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 42,
+        "xpath": "//button[@aria-label='Share']",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 43,
+        "xpath": "//button[@aria-label='Theater mode (t)']",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 44,
+        "xpath": "//a[contains(@class, 'ytp-title-link')]",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 45,
+        "xpath": "//button[contains(@class, 'ytp-unmute')]",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    },
+    {
+        "index": 46,
+        "xpath": "//a[@id='thumbnail']",
+        "predicted_action": null,
+        "status": "Failure",
+        "error": "Message: \nStacktrace:\n\tGetHandleVerifier [0x0x7ff7ab8bfc95+79861]\n\tGetHandleVerifier [0x0x7ff7ab8bfcf0+79952]\n\t(No symbol) [0x0x7ff7ab63cada]\n\t(No symbol) [0x0x7ff7ab694457]\n\t(No symbol) [0x0x7ff7ab69471c]\n\t(No symbol) [0x0x7ff7ab6e8217]\n\t(No symbol) [0x0x7ff7ab6bcb1f]\n\t(No symbol) [0x0x7ff7ab6e4f8b]\n\t(No symbol) [0x0x7ff7ab6bc8b3]\n\t(No symbol) [0x0x7ff7ab685272]\n\t(No symbol) [0x0x7ff7ab686043]\n\tGetHandleVerifier [0x0x7ff7abb7b9cd+2946349]\n\tGetHandleVerifier [0x0x7ff7abb75c4a+2922410]\n\tGetHandleVerifier [0x0x7ff7abb959d7+3052855]\n\tGetHandleVerifier [0x0x7ff7ab8daa7e+189918]\n\tGetHandleVerifier [0x0x7ff7ab8e2a1f+222591]\n\tGetHandleVerifier [0x0x7ff7ab8c8ab4+116244]\n\tGetHandleVerifier [0x0x7ff7ab8c8c69+116681]\n\tGetHandleVerifier [0x0x7ff7ab8af048+11176]\n\tBaseThreadInitThunk [0x0x7ffb82a9e8d7+23]\n\tRtlUserThreadStart [0x0x7ffb83be8d9c+44]\n",
+        "element_outerHTML": null
+    }
+]
